@@ -1,0 +1,61 @@
+=== Training Task: MobileFormer ShipsEar ===
+Timestamp: 2026_01_27_14_20
+Hyperparameters: {
+    "num_epochs": 50,
+    "lr": 0.001,
+    "num_classes": 5,
+    "batch_size": 128,
+    "num_workers": 4,
+    "seed": 42
+}
+----------------------------------------
+Epoch [1/50] - Avg Loss: 1.2417, Val Acc: 0.2176
+Epoch [2/50] - Avg Loss: 0.9168, Val Acc: 0.2497
+Epoch [3/50] - Avg Loss: 0.7254, Val Acc: 0.5381
+Epoch [4/50] - Avg Loss: 0.6088, Val Acc: 0.5607
+Epoch [5/50] - Avg Loss: 0.3678, Val Acc: 0.5434
+Epoch [6/50] - Avg Loss: 0.3261, Val Acc: 0.6569
+Epoch [7/50] - Avg Loss: 0.2537, Val Acc: 0.5274
+Epoch [8/50] - Avg Loss: 0.1858, Val Acc: 0.6956
+Epoch [9/50] - Avg Loss: 0.1166, Val Acc: 0.6889
+Epoch [10/50] - Avg Loss: 0.0855, Val Acc: 0.7397
+Epoch [11/50] - Avg Loss: 0.0720, Val Acc: 0.7477
+Epoch [12/50] - Avg Loss: 0.0894, Val Acc: 0.6275
+Epoch [13/50] - Avg Loss: 0.0734, Val Acc: 0.7543
+Epoch [14/50] - Avg Loss: 0.0532, Val Acc: 0.7383
+Epoch [15/50] - Avg Loss: 0.0355, Val Acc: 0.7263
+Epoch [16/50] - Avg Loss: 0.0324, Val Acc: 0.7864
+Epoch [17/50] - Avg Loss: 0.0186, Val Acc: 0.7864
+Epoch [18/50] - Avg Loss: 0.0174, Val Acc: 0.7557
+Epoch [19/50] - Avg Loss: 0.0259, Val Acc: 0.7637
+Epoch [20/50] - Avg Loss: 0.0245, Val Acc: 0.7477
+Epoch [21/50] - Avg Loss: 0.0210, Val Acc: 0.7744
+Epoch [22/50] - Avg Loss: 0.0276, Val Acc: 0.7891
+Epoch [23/50] - Avg Loss: 0.0271, Val Acc: 0.7717
+Epoch [24/50] - Avg Loss: 0.0330, Val Acc: 0.7276
+Epoch [25/50] - Avg Loss: 0.0582, Val Acc: 0.7236
+Epoch [26/50] - Avg Loss: 0.0459, Val Acc: 0.7276
+Epoch [27/50] - Avg Loss: 0.0530, Val Acc: 0.7303
+Epoch [28/50] - Avg Loss: 0.0736, Val Acc: 0.7196
+Epoch [29/50] - Avg Loss: 0.0720, Val Acc: 0.6929
+Epoch [30/50] - Avg Loss: 0.0813, Val Acc: 0.7383
+Epoch [31/50] - Avg Loss: 0.0419, Val Acc: 0.7570
+Epoch [32/50] - Avg Loss: 0.0287, Val Acc: 0.8051
+Epoch [33/50] - Avg Loss: 0.0189, Val Acc: 0.8077
+Epoch [34/50] - Avg Loss: 0.0097, Val Acc: 0.8224
+Epoch [35/50] - Avg Loss: 0.0080, Val Acc: 0.8184
+Epoch [36/50] - Avg Loss: 0.0156, Val Acc: 0.7637
+Epoch [37/50] - Avg Loss: 0.0088, Val Acc: 0.7931
+Epoch [38/50] - Avg Loss: 0.0053, Val Acc: 0.8104
+Epoch [39/50] - Avg Loss: 0.0035, Val Acc: 0.8171
+Epoch [40/50] - Avg Loss: 0.0015, Val Acc: 0.8318
+Epoch [41/50] - Avg Loss: 0.0009, Val Acc: 0.8451
+Epoch [42/50] - Avg Loss: 0.0006, Val Acc: 0.8411
+Epoch [43/50] - Avg Loss: 0.0006, Val Acc: 0.8398
+Epoch [44/50] - Avg Loss: 0.0006, Val Acc: 0.8358
+Epoch [45/50] - Avg Loss: 0.0004, Val Acc: 0.8438
+Epoch [46/50] - Avg Loss: 0.0003, Val Acc: 0.8425
+Epoch [47/50] - Avg Loss: 0.0006, Val Acc: 0.8398
+Epoch [48/50] - Avg Loss: 0.0003, Val Acc: 0.8371
+Epoch [49/50] - Avg Loss: 0.0003, Val Acc: 0.8358
+Epoch [50/50] - Avg Loss: 0.0004, Val Acc: 0.8385

@@ -1,0 +1,22 @@
+=== Training Task: MobileFormer ShipsEar ===
+Timestamp: 2026_01_27_14_18
+Hyperparameters: {
+    "num_epochs": 50,
+    "lr": 0.001,
+    "num_classes": 5,
+    "batch_size": 128,
+    "num_workers": 4,
+    "seed": 42
+}
+----------------------------------------
+=== Training Task: MobileFormer ShipsEar ===
+Timestamp: 2026_01_27_14_18
+Hyperparameters: {
+    "num_epochs": 50,
+    "lr": 0.001,
+    "num_classes": 5,
+    "batch_size": 128,
+    "num_workers": 4,
+    "seed": 42
+}
+----------------------------------------
